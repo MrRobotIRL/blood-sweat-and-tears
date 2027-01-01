@@ -1,0 +1,61 @@
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;color-scheme:dark;background:#120c0c;color:#f6f1ee;font:17px/1.6 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #ffc928;outline-offset:3px}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(32px,5vw,50px)}
+h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:65ch}
+.band{padding:clamp(44px,7vw,92px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;font-weight:700}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline}
+
+.hero{position:relative;min-height:min(880px,94vh);display:flex;flex-direction:column;justify-content:space-between;gap:36px;padding:14px max(5vw,16px) clamp(28px,4vw,52px);background:#a80f1a url(img/championship_boxing.jpg) 50% 40%/cover;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#a80f1a 0,#a80f1af2 26%,#a80f1a4d 46%,#a80f1a00 60%),linear-gradient(0deg,#120c0c99,#120c0c00 35%)}
+.hero .in{width:100%}
+.hero h1 img{width:min(560px,84vw,62vh);height:auto}
+.hero p{margin-top:24px;font-size:20px;font-weight:600;max-width:34ch}
+#store{margin-top:22px;font-weight:800}
+.button{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#ffc928;color:#120c0c;text-decoration:none}
+
+.modes{background:#f6f1ee;color:#1a0f0f}
+.modes ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:30px 44px}
+.modes li p{margin-top:6px}
+
+.row{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:stretch}
+.row>img{width:100%;height:100%;min-height:340px;max-height:640px;object-fit:cover}
+.row>div{padding:clamp(28px,5vw,68px);display:flex;flex-direction:column;justify-content:center;gap:16px;background:#a80f1a}
+.row.flip>img{order:2}
+.row.flip>div{background:#1f1514}
+
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:34px}
+figure{margin:0}figcaption{padding:8px 0 14px;font-size:15px;color:#d9cdc8}
+.facts{background:#ffc928;color:#1a0f0f}
+.facts dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 44px;margin:32px 0 0}
+dt{font-weight:800;font-size:19px}dd{margin:4px 0 0}
+
+footer{background:#0b0707;padding:34px max(5vw,16px)}
+footer .in{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between;align-items:center;font-size:15px}
+
+.top{background:#a80f1a;padding:14px max(5vw,16px) 44px}
+.top h1{font-size:clamp(34px,6vw,52px);margin-top:44px}
+.top p{margin-top:12px}
+.text{background:#f6f1ee;color:#1a0f0f}
+.text .in{max-width:760px}
+.text h2{font-size:26px;margin:38px 0 10px}
+.text h2:first-child{margin-top:0}
+.text p+p,.text ul+p{margin-top:12px}
+.text ul{margin:10px 0 0;padding-left:22px}.text li{margin:6px 0}
+.email,.publisher{font-weight:700;overflow-wrap:anywhere}
+
+@media(max-width:760px){
+  .row{grid-template-columns:minmax(0,1fr)}.row.flip>img{order:0}.row>img{min-height:0;aspect-ratio:16/10}
+  .shots{grid-template-columns:minmax(0,1fr)}
+  .hero{background-size:auto 54%;background-position:58% 0;background-repeat:no-repeat}
+  .hero::before{background:linear-gradient(0deg,#a80f1a 47%,#a80f1a00 64%,#120c0c00 82%,#120c0ccc)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
